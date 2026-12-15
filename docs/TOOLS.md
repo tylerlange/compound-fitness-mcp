@@ -206,9 +206,10 @@ Constants: `E1RM_MAX_REPS=12`, `_DUAL_IMPLEMENT_MARKERS`, `_SINGLE_IMPLEMENT_MAR
 - `canonical.Canonicalizer` / `merge_exercise` / `seed_aliases`: resolve raw
   source names to exercise ids on import; collect newly-created names + near-match
   suggestions.
-- `adapters/{macrofactor,stronglifts_db,liftin_csv,liftosaur_json}.py` +
+- `adapters/{macrofactor,stronglifts_db,liftin_csv,liftosaur_json,liftosaur_text,liftosaur_api}.py` +
   `detect.py`: one deterministic parser per source (units→lb, dates→ISO),
-  content-based detection. All open source files read-only.
+  content-based detection. File adapters open source files read-only;
+  `liftosaur_api.py` (run by `scripts/sync_liftosaur.py`) only issues GETs.
 - `models.py`: `NormalizedSession` / `NormalizedSet` / `ParsedImport` (the neutral
   model every adapter maps into) + `kg_to_lb`.
 - `seeds.py`: `DEFAULT_ALIASES` (generic name unification, seeded on import).

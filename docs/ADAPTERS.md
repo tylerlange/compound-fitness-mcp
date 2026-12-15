@@ -8,8 +8,9 @@ outside its own adapter, its tests and, for file formats, one line in
 
 The shipped adapters are the reference: `liftin_csv.py` (smallest),
 `macrofactor.py`, `stronglifts_db.py`, `liftosaur_json.py`, `alltrails_gpx.py`.
-No adapter in this repo calls a vendor API. API-backed sources are covered by
-the same contract; see "Two shapes of adapter" below.
+The API reference is Liftosaur: `liftosaur_api.py` plus `scripts/sync_liftosaur.py`
+(its record parser is `liftosaur_text.py`). Every other adapter reads a file.
+API-backed sources follow the same contract; see "Two shapes of adapter" below.
 
 ## 1. Input
 

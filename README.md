@@ -6,10 +6,11 @@ Your lifts live in one app and your runs in another. Compound merges your saved 
 
 Ask things like "How has my squat moved this year?" or "Am I training more consistently than last quarter?" and get answers from your own numbers.
 
-It works from the exports you download, not live connections to your apps. Your history lives in one local file.
+It works from the exports you download. Liftosaur can also sync from its API. Your history lives in one local file.
 
 **Features.**
 - Imports MacroFactor Workouts, StrongLifts, Liftin, Liftosaur and AllTrails (GPX).
+- Syncs Liftosaur from its API (needs a Liftosaur Premium API key).
 - Matches the same exercise across apps.
 - Works with any OpenAI-compatible or MCP client.
 
